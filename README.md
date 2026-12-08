@@ -68,6 +68,10 @@ already there and upload the missing one by hand.
 
 This extension heavily based on Stuart Langridge's Clock Override extension: https://github.com/stuartlangridge/gnome-shell-clock-override
 
+## Security
+
+Please report vulnerabilities privately, see [SECURITY.md](SECURITY.md).
+
 ## License
 
 Changes by Dennis Pohlmann are licensed under GPL-3.0-only (see `LICENSE`), © Dennis Pohlmann.
