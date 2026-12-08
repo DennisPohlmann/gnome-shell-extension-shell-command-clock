@@ -25,10 +25,12 @@ jobs:
       - run: npm run lint
       - name: Check metadata.json
         run: jq -e '.uuid == "shell-command-clock@DennisPohlmann" and (.["shell-version"] | length > 0)' metadata.json
+      - run: npm test
       - run: sudo apt-get update && sudo apt-get install -y libglib2.0-bin
       - run: glib-compile-schemas --strict --dry-run schemas/
       - run: npm run pack
       # shexli exits 0 even with findings, so this step reports and does not gate.
+      # shexli 0.2.1 (April 2026) flags shell-version "51" (EGO-M-004): it predates GNOME 51 (stable since 2026-09-16).
       - run: for z in dist/*.zip; do shexli "$z"; done
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
