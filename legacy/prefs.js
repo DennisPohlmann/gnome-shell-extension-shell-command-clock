@@ -17,7 +17,7 @@ function fillPreferencesWindow(window) {
     const settings = ExtensionUtils.getSettings();
 
     const group = new Adw.PreferencesGroup({
-        description: 'Disable and re-enable extension to apply settings.',
+        description: 'A new command applies at the next refresh. Disable and re-enable the extension to apply the interval and centering.',
     });
 
     const command = new Gtk.Entry({hexpand: true});

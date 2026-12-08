@@ -8,7 +8,7 @@ export default class ShellClockPreferences extends ExtensionPreferences {
         const settings = this.getSettings();
 
         const group = new Adw.PreferencesGroup({
-            description: 'Disable and re-enable extension to apply settings.',
+            description: 'A new command applies at the next refresh. Disable and re-enable the extension to apply the interval and centering.',
         });
 
         const command = new Adw.EntryRow({title: 'Shell command to execute'});
