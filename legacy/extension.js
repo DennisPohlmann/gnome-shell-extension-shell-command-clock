@@ -80,7 +80,7 @@ class ShellClockExtension {
             proc = Gio.Subprocess.new(['/bin/sh', '-c', cmd],
                 Gio.SubprocessFlags.STDOUT_PIPE | Gio.SubprocessFlags.STDERR_SILENCE);
         } catch (e) {
-            console.error(`Shell Clock: ${e.message}`);
+            console.error(`Shell Command Clock: ${e.message}`);
             return;
         }
         this._proc = proc;
@@ -96,7 +96,7 @@ class ShellClockExtension {
                 this._output = stdout.split('\n')[0];
                 this._label.text = this._output;
             } catch (e) {
-                console.error(`Shell Clock: ${e.message}`);
+                console.error(`Shell Command Clock: ${e.message}`);
             }
         });
     }
