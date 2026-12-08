@@ -1,0 +1,31 @@
+# Shell Clock - Gnome Shell Extension
+
+Executes any shell command and display the output in clock area.
+
+## Example Commands
+
+Kernel version:
+`uname -r`
+
+Current user:
+`whoami`
+
+OpenGL vendor:
+`glxinfo | grep -i "opengl vendor" | cut -d: -f 2`
+
+CPU temperature:
+`sensors | grep -i "Package id 0" | cut -d: -f2`
+
+## Installation
+
+Requires GNOME 50 or 51. From this directory:
+
+`cp -r . ~/.local/share/gnome-shell/extensions/shell-clock`
+
+Log out and back in, then run:
+
+`gnome-extensions enable shell-clock`
+
+## Credits
+
+This extension heavily based on Stuart Langridge's Clock Override extension: https://github.com/stuartlangridge/gnome-shell-clock-override 
