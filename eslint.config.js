@@ -25,4 +25,8 @@ export default [
         files: ['legacy/**/*.js'],
         languageOptions: {sourceType: 'script'},
     },
+    {
+        files: ['test/**/*.js'],
+        languageOptions: {globals: globals.node},
+    },
 ];
