@@ -1,5 +1,5 @@
 {
-  "description": "Executes any shell command and display the output in clock area. See GitHub page for examples.\n",
+  "description": "Executes any shell command and display the output in clock area. See GitHub page for examples.",
   "name": "Shell Clock",
   "settings-schema": "org.gnome.shell.extensions.shell-clock",
   "shell-version": [
@@ -7,6 +7,5 @@
     "51"
   ],
   "url": "https://github.com/DennisPohlmann/gnome-shell-extension-shell-clock",
-  "uuid": "shell-clock@DennisPohlmann",
-  "version": 2
+  "uuid": "shell-clock@DennisPohlmann"
 }
