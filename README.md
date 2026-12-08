@@ -20,7 +20,7 @@ CPU temperature:
 
 ## Installation
 
-Requires GNOME 50 or 51. From this directory:
+Requires GNOME 46 to 51. From this directory:
 
 `cp -r . ~/.local/share/gnome-shell/extensions/shell-clock@DennisPohlmann`
 
