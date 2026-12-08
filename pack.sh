@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the zips for extensions.gnome.org into dist/: GNOME 46+ and the GNOME 42-44 legacy build.
+# Builds the zips for extensions.gnome.org into dist/: GNOME 45+ and the GNOME 42-44 legacy build.
 set -eu
 uuid=shell-command-clock@DennisPohlmann
 schema=schemas/org.gnome.shell.extensions.shell-clock.gschema.xml

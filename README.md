@@ -4,7 +4,7 @@
 
 A fork of Murat Çileli's "Shell Clock" extension.
 
-Executes any shell command and display the output in clock area.
+Executes any shell command and displays the output in the clock area.
 
 ## Screenshots
 
@@ -56,8 +56,9 @@ Log out and back in, then run:
 
 Pushing a tag `v*` runs `.github/workflows/release.yml`. It builds both zips
 and uploads them to extensions.gnome.org with `gnome-extensions upload`. It
-needs the repository secrets `EGO_USERNAME` and `EGO_PASSWORD` of the
-extensions.gnome.org account. Each upload accepts the terms of service of
+needs the secrets `EGO_USERNAME` and `EGO_PASSWORD` of the extensions.gnome.org
+account in the repository environment `main`, whose deployment rules must allow
+tags `v*`. Each upload accepts the terms of service of
 extensions.gnome.org, and every version still goes through the review there.
 
 If the upload fails, do not re-run the job: it would upload the zips that
