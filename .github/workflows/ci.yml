@@ -21,5 +21,5 @@ jobs:
       - run: npm run lint
       - name: Check metadata.json
         run: jq -e '.uuid == "shell-clock@DennisPohlmann" and (.["shell-version"] | length > 0)' metadata.json
-      - run: sudo apt-get install -y libglib2.0-bin
+      - run: sudo apt-get update && sudo apt-get install -y libglib2.0-bin
       - run: glib-compile-schemas --strict --dry-run schemas/
