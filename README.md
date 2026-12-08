@@ -20,11 +20,11 @@ CPU temperature:
 
 Requires GNOME 50 or 51. From this directory:
 
-`cp -r . ~/.local/share/gnome-shell/extensions/shell-clock`
+`cp -r . ~/.local/share/gnome-shell/extensions/shell-clock@DennisPohlmann`
 
 Log out and back in, then run:
 
-`gnome-extensions enable shell-clock`
+`gnome-extensions enable shell-clock@DennisPohlmann`
 
 ## Credits
 
