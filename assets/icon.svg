@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <mask id="cut">
+      <rect width="16" height="16" fill="#fff"/>
+      <circle cx="12.25" cy="12.25" r="4.25" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke="#2e3436" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g mask="url(#cut)">
+      <rect x="0.75" y="1.75" width="13" height="10.5" rx="1.5"/>
+      <path d="M3.5 4.75l2 1.75-2 1.75M6.5 8.25h2.5"/>
+    </g>
+    <circle cx="12.25" cy="12.25" r="3"/>
+    <path d="M12.25 10.75v1.5h1.25"/>
+  </g>
+</svg>

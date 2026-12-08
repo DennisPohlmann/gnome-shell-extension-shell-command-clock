@@ -1,5 +1,7 @@
 # Shell Command Clock - GNOME Shell Extension
 
+<img src="assets/icon.svg" width="64" height="64" alt="Shell Command Clock icon">
+
 A fork of Murat Çileli's "Shell Clock" extension.
 
 Executes any shell command and display the output in clock area.
