@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are documented in this file. The format
+follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [0.1.0] - 2026-12-08
+
+First release on extensions.gnome.org.
+
+### Added
+
+- Shows the first line of a shell command's output in place of the top bar clock.
+- Re-runs the command on every clock tick, plus an optional refresh interval in seconds.
+- Option to center the clock between the left and right panel items.
+- Preferences for the command, the refresh interval and the centering.
+- Support for GNOME 45 to 51, and a legacy build for GNOME 42 to 44.
+
+### Changed
+
+- Fork of Murat Çileli's "Shell Clock", renamed to "Shell Command Clock" with
+  the UUID `shell-command-clock@DennisPohlmann`.
+- Changes are licensed under GPL-3.0-only. The MIT notice of the original is
+  kept in `LICENSE.MIT`.

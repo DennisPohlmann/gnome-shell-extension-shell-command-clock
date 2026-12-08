@@ -69,6 +69,10 @@ already there and upload the missing one by hand.
 
 This extension heavily based on Stuart Langridge's Clock Override extension: https://github.com/stuartlangridge/gnome-shell-clock-override
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## Security
 
 Please report vulnerabilities privately, see [SECURITY.md](SECURITY.md).
