@@ -22,9 +22,12 @@ CPU temperature:
 
 ## Installation
 
-Requires GNOME 46 to 51. From this directory:
+Requires GNOME 46 to 51. From this directory (needs `npm` and `zip`):
 
-`cp -r . ~/.local/share/gnome-shell/extensions/shell-clock@DennisPohlmann`
+```sh
+npm run pack
+gnome-extensions install --force dist/shell-clock@DennisPohlmann.shell-extension.zip
+```
 
 Log out and back in, then run:
 
