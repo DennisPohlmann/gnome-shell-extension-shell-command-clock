@@ -22,7 +22,7 @@ CPU temperature:
 
 ## Installation
 
-Supported: GNOME 42 to 44 and 46 to 51, which covers Ubuntu 22.04 (GNOME 42),
+Supported: GNOME 42 to 51, which covers Ubuntu 22.04 (GNOME 42),
 24.04 (46), 26.04 (50) and 26.10 (51).
 
 Build both zips from this directory (needs `npm`, `zip` and `glib-compile-schemas`):
@@ -33,7 +33,7 @@ npm run pack
 
 Then install the one for your GNOME version (`gnome-shell --version`):
 
-- GNOME 46 to 51:
+- GNOME 45 to 51:
   `gnome-extensions install --force dist/shell-command-clock@DennisPohlmann.shell-extension.zip`
 - GNOME 42 to 44:
   `gnome-extensions install --force dist/shell-command-clock@DennisPohlmann.legacy.shell-extension.zip`
