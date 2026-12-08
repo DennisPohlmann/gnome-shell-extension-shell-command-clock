@@ -42,6 +42,18 @@ Log out and back in, then run:
 
 `gnome-extensions enable shell-command-clock@DennisPohlmann`
 
+## Release
+
+Pushing a tag `v*` runs `.github/workflows/release.yml`. It builds both zips
+and uploads them to extensions.gnome.org with `gnome-extensions upload`. It
+needs the repository secrets `EGO_USERNAME` and `EGO_PASSWORD` of the
+extensions.gnome.org account. Each upload accepts the terms of service of
+extensions.gnome.org, and every version still goes through the review there.
+
+If the upload fails, do not re-run the job: it would upload the zips that
+already arrived a second time. Check on extensions.gnome.org which zip is
+already there and upload the missing one by hand.
+
 ## Credits
 
 This extension heavily based on Stuart Langridge's Clock Override extension: https://github.com/stuartlangridge/gnome-shell-clock-override

@@ -1,0 +1,32 @@
+name: Release
+
+# Runs only when a v* tag is pushed, so only after a release was approved.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    # `gnome-extensions upload` exists since GNOME Shell 49; Ubuntu 26.04 ships 50.
+    container: ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd # ubuntu:26.04
+    steps:
+      - name: Install tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends gnome-shell zip libglib2.0-bin ca-certificates
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sh pack.sh
+      # --accept-tos: with every upload the account owner (Dennis) accepts both
+      # extensions.gnome.org conditions, GNOME Shell license compliance and the terms of service.
+      # The password goes in on stdin (-P -), so it never shows up in the process list or the log.
+      - name: Upload to extensions.gnome.org
+        env:
+          EGO_USERNAME: ${{ secrets.EGO_USERNAME }}
+          EGO_PASSWORD: ${{ secrets.EGO_PASSWORD }}
+        run: printf '%s\n' "$EGO_PASSWORD" | gnome-extensions upload --accept-tos -u "$EGO_USERNAME" -P - dist/*.zip
