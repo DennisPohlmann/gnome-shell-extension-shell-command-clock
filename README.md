@@ -6,6 +6,16 @@ A fork of Murat Çileli's "Shell Clock" extension.
 
 Executes any shell command and display the output in clock area.
 
+## Screenshots
+
+The clock shows the output of `echo "CPU 42°C · $(date +%H:%M)"`:
+
+![Top bar with Shell Command Clock](assets/screenshot.png)
+
+Preferences:
+
+![Shell Command Clock preferences](assets/screenshot-prefs.png)
+
 ## Example Commands
 
 Kernel version:
