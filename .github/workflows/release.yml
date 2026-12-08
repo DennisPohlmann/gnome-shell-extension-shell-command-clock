@@ -11,6 +11,8 @@ permissions:
 jobs:
   upload:
     runs-on: ubuntu-latest
+    # EGO_USERNAME/EGO_PASSWORD are secrets of this environment; it must allow v* tags.
+    environment: main
     # `gnome-extensions upload` exists since GNOME Shell 49; Ubuntu 26.04 ships 50.
     container: ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd # ubuntu:26.04
     steps:
