@@ -1,6 +1,6 @@
 {
   "description": "Executes any shell command and display the output in clock area. See GitHub page for examples.",
-  "name": "Shell Clock",
+  "name": "Shell Command Clock",
   "settings-schema": "org.gnome.shell.extensions.shell-clock",
   "shell-version": [
     "50",

@@ -1,4 +1,6 @@
-# Shell Clock - Gnome Shell Extension
+# Shell Command Clock - GNOME Shell Extension
+
+A fork of Murat Çileli's "Shell Clock" extension.
 
 Executes any shell command and display the output in clock area.
 
