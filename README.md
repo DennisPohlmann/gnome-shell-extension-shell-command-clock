@@ -28,4 +28,10 @@ Log out and back in, then run:
 
 ## Credits
 
-This extension heavily based on Stuart Langridge's Clock Override extension: https://github.com/stuartlangridge/gnome-shell-clock-override 
+This extension heavily based on Stuart Langridge's Clock Override extension: https://github.com/stuartlangridge/gnome-shell-clock-override
+
+## License
+
+Changes by Dennis Pohlmann are licensed under GPL-3.0-only (see `LICENSE`), © Dennis Pohlmann.
+
+Based on Murat Çileli's MIT-licensed original; its notice is kept in `LICENSE.MIT`.
