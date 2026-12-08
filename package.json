@@ -4,7 +4,7 @@
   "scripts": {
     "lint": "eslint .",
     "test": "node --test",
-    "pack": "rm -rf dist && mkdir dist && zip -qX dist/shell-clock@DennisPohlmann.shell-extension.zip extension.js prefs.js metadata.json schemas/org.gnome.shell.extensions.shell-clock.gschema.xml LICENSE LICENSE.MIT"
+    "pack": "rm -rf dist && mkdir dist && zip -qX dist/shell-command-clock@DennisPohlmann.shell-extension.zip extension.js prefs.js metadata.json schemas/org.gnome.shell.extensions.shell-clock.gschema.xml LICENSE LICENSE.MIT"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

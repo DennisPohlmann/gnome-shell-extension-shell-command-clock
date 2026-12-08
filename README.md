@@ -26,12 +26,12 @@ Requires GNOME 46 to 51. From this directory (needs `npm` and `zip`):
 
 ```sh
 npm run pack
-gnome-extensions install --force dist/shell-clock@DennisPohlmann.shell-extension.zip
+gnome-extensions install --force dist/shell-command-clock@DennisPohlmann.shell-extension.zip
 ```
 
 Log out and back in, then run:
 
-`gnome-extensions enable shell-clock@DennisPohlmann`
+`gnome-extensions enable shell-command-clock@DennisPohlmann`
 
 ## Credits
 
