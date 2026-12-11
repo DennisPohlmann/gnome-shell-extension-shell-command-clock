@@ -57,14 +57,17 @@ Log out and back in, then run:
 ## Release
 
 Pushing a tag `v*` runs `.github/workflows/release.yml`. It builds the zip
-and uploads it to extensions.gnome.org with `gnome-extensions upload`. It
-needs the secrets `EGO_USERNAME` and `EGO_PASSWORD` of the extensions.gnome.org
-account in the repository environment `main`, whose deployment rules must allow
-tags `v*`. Each upload accepts the terms of service of
-extensions.gnome.org, and every version still goes through the review there.
+and uploads it to extensions.gnome.org with `gnome-extensions upload`. After
+that it creates a GitHub release for the tag with the zip attached and the
+tag's section of `CHANGELOG.md` as notes. It needs the secrets `EGO_USERNAME`
+and `EGO_PASSWORD` of the extensions.gnome.org account in the repository
+environment `main`, whose deployment rules must allow tags `v*`. Each upload
+accepts the terms of service of extensions.gnome.org, and every version still
+goes through the review there.
 
 If the upload fails, check on extensions.gnome.org whether the zip arrived
-before you re-run the job, so it is not uploaded twice.
+before you re-run the job, so it is not uploaded twice. If only the GitHub
+release fails, re-run just that job.
 
 ## Credits
 
