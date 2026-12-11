@@ -20,8 +20,4 @@ export default [
             },
         },
     },
-    {
-        files: ['test/**/*.js'],
-        languageOptions: {globals: globals.node},
-    },
 ];
