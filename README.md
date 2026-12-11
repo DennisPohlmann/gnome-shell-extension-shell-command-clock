@@ -32,21 +32,18 @@ CPU temperature:
 
 ## Installation
 
-Supported: GNOME 42 to 51, which covers Ubuntu 22.04 (GNOME 42),
-24.04 (46), 26.04 (50) and 26.10 (51).
+Supported: GNOME 50 and 51, the versions GNOME still maintains. That covers
+Ubuntu 26.04 (GNOME 50) and 26.10 (51).
 
-Build both zips from this directory (needs `npm`, `zip` and `glib-compile-schemas`):
+Build the zip from this directory (needs `npm` and `zip`):
 
 ```sh
 npm run pack
 ```
 
-Then install the one for your GNOME version (`gnome-shell --version`):
+Then install it:
 
-- GNOME 45 to 51:
-  `gnome-extensions install --force dist/shell-command-clock@DennisPohlmann.shell-extension.zip`
-- GNOME 42 to 44:
-  `gnome-extensions install --force dist/shell-command-clock@DennisPohlmann.legacy.shell-extension.zip`
+`gnome-extensions install --force dist/shell-command-clock@DennisPohlmann.shell-extension.zip`
 
 Log out and back in, then run:
 
@@ -54,16 +51,15 @@ Log out and back in, then run:
 
 ## Release
 
-Pushing a tag `v*` runs `.github/workflows/release.yml`. It builds both zips
-and uploads them to extensions.gnome.org with `gnome-extensions upload`. It
+Pushing a tag `v*` runs `.github/workflows/release.yml`. It builds the zip
+and uploads it to extensions.gnome.org with `gnome-extensions upload`. It
 needs the secrets `EGO_USERNAME` and `EGO_PASSWORD` of the extensions.gnome.org
 account in the repository environment `main`, whose deployment rules must allow
 tags `v*`. Each upload accepts the terms of service of
 extensions.gnome.org, and every version still goes through the review there.
 
-If the upload fails, do not re-run the job: it would upload the zips that
-already arrived a second time. Check on extensions.gnome.org which zip is
-already there and upload the missing one by hand.
+If the upload fails, check on extensions.gnome.org whether the zip arrived
+before you re-run the job, so it is not uploaded twice.
 
 ## Credits
 

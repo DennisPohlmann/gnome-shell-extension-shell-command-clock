@@ -2,8 +2,8 @@
 
 ## Supported versions
 
-Only the latest version on extensions.gnome.org gets security fixes. This
-covers both builds: GNOME 45 and newer, and the legacy build for GNOME 42 to 44.
+Only the latest version on extensions.gnome.org gets security fixes. It
+supports GNOME 50 and 51.
 
 ## Reporting a vulnerability
 
