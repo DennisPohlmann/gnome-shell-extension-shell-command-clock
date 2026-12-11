@@ -66,7 +66,6 @@ export default class ShellClockExtension extends Extension {
         Main.panel._centerBox.translation_x = Math.round(gapMiddle - (center.x1 + center.x2) / 2);
     }
 
-    // shortcut: a command that never exits blocks later refreshes, add a timeout if that bites.
     _refresh() {
         if (this._proc)
             return;

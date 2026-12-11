@@ -30,6 +30,11 @@ OpenGL vendor:
 CPU temperature:
 `sensors | grep -i "Package id 0" | cut -d: -f2`
 
+## Known limitations
+
+Only one command runs at a time. A command that never exits blocks all later
+updates until the extension is disabled and enabled again.
+
 ## Installation
 
 Supported: GNOME 50 and 51, the versions GNOME still maintains. That covers
