@@ -5,6 +5,7 @@
 A fork of Murat Çileli's "Shell Clock" extension.
 
 Executes any shell command and displays the output in the clock area.
+The clock can sit at the left, in the center or at the right of the top bar.
 
 ## Screenshots
 
