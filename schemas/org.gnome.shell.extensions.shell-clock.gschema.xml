@@ -1,4 +1,9 @@
 <schemalist>
+  <enum id="org.gnome.shell.extensions.shell-clock.position">
+    <value nick="left" value="0"/>
+    <value nick="center" value="1"/>
+    <value nick="right" value="2"/>
+  </enum>
   <schema id="org.gnome.shell.extensions.shell-clock" path="/org/gnome/shell/extensions/shell-clock/">
     <key name="shell-command" type="s">
       <default>'echo "Hello Shell Clock!"'</default>
@@ -14,6 +19,11 @@
       <default>false</default>
       <summary>Center between panel items</summary>
       <description>Center the clock in the free space between the left and right panel items instead of on the screen.</description>
+   </key>
+    <key name="clock-position" enum="org.gnome.shell.extensions.shell-clock.position">
+      <default>'center'</default>
+      <summary>Clock position</summary>
+      <description>Place the clock at the left, in the center or at the right of the top bar.</description>
    </key>
   </schema>
 </schemalist>

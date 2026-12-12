@@ -5,6 +5,10 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Setting for the clock position: left, center or right in the top bar.
+
 ### Fixed
 
 - The settings path now matches the schema id (`shell-clock` instead of

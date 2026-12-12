@@ -1,5 +1,5 @@
 {
-  "description": "Shows the output of a shell command in place of the clock in the top bar.\n\nFeatures:\n• Runs any shell command and shows the first line of its output\n• Re-runs on every clock tick, plus an optional refresh interval in seconds\n• Option to center the clock between the left and right panel items\n• Settings in the extension preferences\n\nNote: the command runs as your user via /bin/sh. Only enter commands you trust.\n\nBased on Shell Clock by Murat Çileli.\n\nPlease report bugs on GitHub.",
+  "description": "Shows the output of a shell command in place of the clock in the top bar.\n\nFeatures:\n• Runs any shell command and shows the first line of its output\n• Re-runs on every clock tick, plus an optional refresh interval in seconds\n• Clock position at the left, in the center or at the right of the top bar\n• Option to center the clock between the left and right panel items\n• Settings in the extension preferences\n\nNote: the command runs as your user via /bin/sh. Only enter commands you trust.\n\nBased on Shell Clock by Murat Çileli.\n\nPlease report bugs on GitHub.",
   "name": "Shell Command Clock",
   "version-name": "0.2.0",
   "settings-schema": "org.gnome.shell.extensions.shell-clock",

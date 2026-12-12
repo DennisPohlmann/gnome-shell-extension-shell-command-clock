@@ -27,7 +27,14 @@ export default class ShellClockExtension extends Extension {
             });
         }
 
-        if (this._settings.get_boolean('center-between-items')) {
+        const position = this._settings.get_string('clock-position');
+        if (position !== 'center') {
+            const container = this._dateMenu.container;
+            this._clockParent = container.get_parent();
+            this._clockIndex = this._clockParent.get_children().indexOf(container);
+            this._clockParent.remove_child(container);
+            (position === 'left' ? Main.panel._leftBox : Main.panel._rightBox).add_child(container);
+        } else if (this._settings.get_boolean('center-between-items')) {
             const {_leftBox, _centerBox, _rightBox} = Main.panel;
             this._layoutSignals = [_leftBox, _centerBox, _rightBox].map(box =>
                 [box, box.connect('notify::allocation', () => this._centerClock())]);
@@ -46,6 +53,13 @@ export default class ShellClockExtension extends Extension {
         this._layoutSignals?.forEach(([box, id]) => box.disconnect(id));
         this._layoutSignals = null;
         Main.panel._centerBox.translation_x = 0;
+
+        if (this._clockParent) {
+            const container = this._dateMenu.container;
+            container.get_parent().remove_child(container);
+            this._clockParent.insert_child_at_index(container, this._clockIndex);
+            this._clockParent = null;
+        }
 
         this._label.disconnect(this._signalId);
         this._label.text = this._dateMenu._clock.clock;
