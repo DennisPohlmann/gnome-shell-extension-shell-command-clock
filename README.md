@@ -9,7 +9,11 @@ The clock can sit at the left, in the center or at the right of the top bar.
 
 ## Screenshots
 
-The clock shows the output of `echo "CPU 42°C · $(date +%H:%M)"`:
+The clock shows kernel version, date, time, Unix time and calendar week:
+
+```sh
+echo "$(uname -r) │ $(date '+%A, %d %B %Y · %H:%M:%S %Z │ %s │ KW%V')"
+```
 
 ![Top bar with Shell Command Clock](assets/screenshot.png)
 
@@ -30,6 +34,14 @@ OpenGL vendor:
 
 CPU temperature:
 `sensors | grep -i "Package id 0" | cut -d: -f2`
+
+Kernel, date, time, Unix time and calendar week (the seconds only keep
+running with a refresh interval of 1; with 0 the command runs only when the
+clock ticks):
+
+```sh
+echo "$(uname -r) │ $(date '+%A, %d %B %Y · %H:%M:%S %Z │ %s │ KW%V')"
+```
 
 ## Known limitations
 
