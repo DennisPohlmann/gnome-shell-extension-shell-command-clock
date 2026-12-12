@@ -1,5 +1,5 @@
 <schemalist>
-  <schema id="org.gnome.shell.extensions.shell-clock" path="/org/gnome/shell/extensions/shell_clock/">
+  <schema id="org.gnome.shell.extensions.shell-clock" path="/org/gnome/shell/extensions/shell-clock/">
     <key name="shell-command" type="s">
       <default>'echo "Hello Shell Clock!"'</default>
       <summary>Shell Command</summary>

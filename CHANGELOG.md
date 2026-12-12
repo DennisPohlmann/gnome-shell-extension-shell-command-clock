@@ -3,6 +3,14 @@
 All notable changes to this project are documented in this file. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- The settings path now matches the schema id (`shell-clock` instead of
+  `shell_clock`). Settings saved with an earlier version are not carried over:
+  set the command, interval and centering once more after the update.
+
 ## [0.2.0] - 2026-12-12
 
 ### Added
@@ -33,5 +41,6 @@ First release on extensions.gnome.org.
 - Changes are licensed under GPL-3.0-only. The MIT notice of the original is
   kept in `LICENSE.MIT`.
 
+[Unreleased]: https://github.com/DennisPohlmann/gnome-shell-extension-shell-command-clock/compare/v0.2.0...HEAD
 [0.2.0]: https://github.com/DennisPohlmann/gnome-shell-extension-shell-command-clock/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/DennisPohlmann/gnome-shell-extension-shell-command-clock/releases/tag/v0.1.0
