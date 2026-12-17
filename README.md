@@ -9,13 +9,15 @@ The clock can sit at the left, in the center or at the right of the top bar.
 
 ## Screenshots
 
-The clock shows kernel version, date, time, Unix time and calendar week:
+Top: without the extension the top bar shows the stock date and time.
+Bottom: with the extension it shows the output of a shell command, here
+kernel version, date, time, Unix time and calendar week:
 
 ```sh
 echo "$(uname -r) │ $(date '+%A, %d %B %Y · %H:%M:%S %Z │ %s │ KW%V')"
 ```
 
-![Top bar with Shell Command Clock](assets/screenshot.png)
+![Top bar without (Off) and with (On) the extension](assets/screenshot.png)
 
 Preferences:
 
