@@ -53,7 +53,8 @@ updates until the extension is disabled and enabled again.
 Supported: GNOME 50 and 51, the versions GNOME still maintains. That covers
 Ubuntu 26.04 (GNOME 50) and 26.10 (51).
 
-Build the zip from this directory (needs `npm` and `zip`):
+Install it from [extensions.gnome.org](https://extensions.gnome.org/extension/12205/shell-command-clock/)
+or build the zip yourself from this directory (needs `npm` and `zip`):
 
 ```sh
 npm run pack
