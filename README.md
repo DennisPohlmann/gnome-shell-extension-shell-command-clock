@@ -1,6 +1,6 @@
 # Shell Command Clock - GNOME Shell Extension
 
-<img src="assets/icon.svg" width="64" height="64" alt="Shell Command Clock icon">
+<p align="center"><img src="assets/icon.png" width="64" height="64" alt="Shell Command Clock icon"></p>
 
 A fork of Murat Çileli's "Shell Clock" extension.
 
